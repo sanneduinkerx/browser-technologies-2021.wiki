@@ -23,7 +23,7 @@ Hierdoor wordt, volgens Aarron Walter, de gebruikerservaring per laag verbeterd.
 
 ## Extra onderzoek en leesmateriaal:
 
-**Wat is Progressive Enhancement (PE)?:**
+### Wat is Progressive Enhancement (PE)?:
 
 Progressive enhancement is een methode die web developers gebruiken om een zo goed mogelijke website te bouwen en maken dat zo goed mogelijk werkt op alle browsers. Zelfs als er bepaalde alerts zijn of iets niet werkt, zoals wanneer de javascript niet eens aankomt door een error. De gebruiker moet nog steeds zijn/haar taak kunnen voltooien. 
 
@@ -31,7 +31,7 @@ Het is een principe waarbij je begint met een rock-solid foundation, HTML in dit
 
 Met PE denk je van te voren na welke basis web technologie je in het project gebruikt en waar je op terug valt als iets wegvalt binnen het project. 
 
-**Understanding Progressive Enhancement - Aaron Gustafson:**
+### Understanding Progressive Enhancement - Aaron Gustafson:
 
 -----
 *graceful degradation (las het meerdere keren in articles)*
@@ -67,7 +67,7 @@ Dan komt de CSS. De styling van de website, en de mensen die hiervan houden hebb
 
 Als laatste de Javascript. Met de interactie die erbij komt, de kers op de taart. De gehele gebruikerservaring is dan maximaal.
 
-**Is progressive Enhancement Dead Yet? - Heydon Pickering**
+### Is progressive Enhancement Dead Yet? - Heydon Pickering:
 
 Je kan PE helaas niet installeren met NPM. 
 
