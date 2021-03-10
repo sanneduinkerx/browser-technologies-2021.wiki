@@ -67,6 +67,22 @@ Dan komt de CSS. De styling van de website, en de mensen die hiervan houden hebb
 
 Als laatste de Javascript. Met de interactie die erbij komt, de kers op de taart. De gehele gebruikerservaring is dan maximaal.
 
+**Is progressive Enhancement Dead Yet? - Heydon Pickering**
+
+Je kan PE helaas niet installeren met NPM. 
+
+Als voorbeeld het skateboard:
+Stel je hebt 2 skateboards:
+1. Je hebt een normaal skateboard (dit is dan de oude browsers)
+2. En een skateboard waarop je een stuur monteert en wordt daarmee een scooter (dit zijn de nieuwe browsers met het stuur als een feature, progressive enhanced)
+
+Het oude skateboard zonder stuur werkt nog steeds. 
+
+(type=module werkt niet bij oude browsers)
+
+Let op: enhancement is niet alleen javascript toepassen, het zijn bepaalde features toepassen. En zonder de javascript als dat niet werkt nog steeds de website te gebruiken is.
+PE betekent minder code en minder effort. En gebruik JS alleen waar het voor gebruikt is. 
+
 ## Link naar website over Progressive enhancement met metafoor
 
 ### Bronnen:
