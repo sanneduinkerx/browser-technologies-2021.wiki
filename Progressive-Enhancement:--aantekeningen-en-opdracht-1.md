@@ -84,6 +84,7 @@ Let op: enhancement is niet alleen javascript toepassen, het zijn bepaalde featu
 PE betekent minder code en minder effort. En gebruik JS alleen waar het voor gebruikt is. 
 
 ## Link naar website over Progressive enhancement met metafoor
+[https://bvictorb.github.io/progressive-enhancement/](https://bvictorb.github.io/progressive-enhancement/)
 
 ### Bronnen:
 - [Aarron Walters Hierarchy of User Needs](https://www.nngroup.com/articles/theory-user-delight/)
