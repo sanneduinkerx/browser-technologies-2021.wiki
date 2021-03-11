@@ -13,10 +13,9 @@ Onderzoek minimaal twee features. Dat betekent uitvogelen wat het voor impact he
 - [Muis/trackpad werkt niet](#Muistrackpad-)
 
 # Afbeeldingen 🖼
-Afbeeldingen kun je makkelijk uitzetten, en er zijn mensen die dit met opzet doen. Maar er kunnen ook andere problemen zijn waardoor een afbeelding niet zou kunnen laden. Misschien door trage internetverbinding of omdat die persoon blind is of slecht zicht heeft. Ik ga testen wat er gebeurt als je de afbeeldingen disabled. Tegen welke problemen je dan aanloopt en hoe je dit kunt oplossen.
+Afbeeldingen kun je makkelijk uitzetten, en er zijn mensen die dit met opzet doen. Maar er kunnen ook andere problemen zijn waardoor een afbeelding niet zou kunnen laden. Misschien door trage internetverbinding. Ofomdat die persoon blind is of slecht zicht heeft, en maakt gebruikt van een screenreader
 
-## Wat voor problemen veroorzaakt het uitzetten van afbeeldingen?
-Er zijn verschillende redenen waarom mensen het uitzetten, dit kan zijn door religie, omdat ze niet willen dat kinderen bepaalde afbeeldingen kunnen zien of omdat het afleidend is ([Wikipedia](https://en.wikipedia.org/wiki/Help:Options_to_hide_an_image)). Ook zijn er mensen die dit uitzetten in emails, omdat je anders meer spam krijgt door spammers ([Why would someone block images in email?](https://security.stackexchange.com/questions/7489/why-would-someone-want-to-block-images-in-email)). En je hebt natuurlijk mensen met slecht of geen zicht die gebruik maken van een screenreader.
+Er zijn verschillende redenen waarom mensen het uitzetten, dit kan zijn door religie, omdat ze niet willen dat kinderen bepaalde afbeeldingen kunnen zien of omdat het afleidend is ([Wikipedia](https://en.wikipedia.org/wiki/Help:Options_to_hide_an_image)). Ook zijn er mensen die dit uitzetten in emails, omdat je anders meer spam krijgt door spammers ([Why would someone block images in email?](https://security.stackexchange.com/questions/7489/why-would-someone-want-to-block-images-in-email)). 
 
 Waar lopen deze mensen dan tegenaan? Vaak zijn afbeeldingen een ondersteuning van een tekst en snap je het zonder de afbeelding minder. Soms is vergeten om alt tekst te vullen en zie je helemaal geen beschrijving, dit betekent ook dat de screenreader het niet kan lezen, normaal kunnen die de alt tekst zien. 
 
@@ -79,26 +78,60 @@ Er staan een aantal tips op [WebAIM](https://webaim.org/techniques/alttext/) ove
 Belangrijk is als een afbeelding een link is, dat de alt tekst ook binnen de link zit, zodat de gebruiker kan zien dat je erop kan drukken voor meer informatie.
 
 # Muis/trackpad 🖱
-Soms werkt een muis of trackpad niet meer of tijdelijk niet en moet de gebruiker met een toetsenbord een website gebruiken. Ik ga testen hoe je alleen met toetsenbord door een website kunt en wat voor problemen dit opbrengt, en hoe je dit zo goed mogelijk kunt oplossen.
+Mensen die slecht of geen zicht hebben gebruiken bijvoorbeeld ook alleen keyboard omdat ze hun cursor niet kunnen zien. Met het keyboard wordt dan ook met een screenreader gelezen. Er zijn ook mensen die wel zien en alleen keyboard gebruiken omdat ze dat fijner vinden. Of wanneer je trackpad of muis niet werkt of tijdelijk niet werkt wordt gebruik gemaakt van het keyboard. Het kan ook zijn omdat iemand een lichamelijke disability heeft dat zorgt voor pijn bij beweging van de muis ([User Testing](https://www.usertesting.com/blog/why-keyboard-usability-is-more-important-than-you-think)).
 
-## Wat voor problemen veroorzaakt het gebruik van keyboard?
-irritaties, cases van andere gebruikers die dit alleen kunnen gebruiken.
-eindeloos klikken op tab omdat er 60 links zitten in de navigatie alleen, kost veel tijd.
+## Irritaties bij gebruik van keyboard op sites:
+Je moet eindeloos door links navigeren en het kost je dus meer tijd op een website om te komen waar je wilt zijn. Als je net die ene link mist moet je weer helemaal door de site springen. 
 
 ## Hoe test je dit?
+Probeer op de website te navigeren en iets te zoeken zonder je muis of touchpad te gebruiken. Ik ga door de links met tab en probeer dan een artikel te zoeken op een website.
 
-## Testen op sites
+## Testen op site
 
 ### Jumbo:
 
-Site: [Jumbo]()
-...
+Site: [Jumbo](https://www.jumbo.com/)
+
+Om bij de zoekbalk te komen om een product te zoeken moet ik al 7 keer op tab drukken omdat er bovenaan ook links staan:
+
+<img width="1000" alt="home pagina jumbo" src="https://user-images.githubusercontent.com/60745348/110801730-d28e5c00-827d-11eb-810c-ac583f536146.png">
+
+Ik zoek dan naar bananen als ik daar ben en ik wil graag bio bananen duurt het lang voordat ik bij de bananen ben omdat ik door de erg lange navigatie moet klikken:
+
+<img width="1000" alt="bio bananen focussen" src="https://user-images.githubusercontent.com/60745348/110801748-d5894c80-827d-11eb-8802-832efd86a231.png">
+
+Dit zijn wel grote **frustraties** als je alleen keyboard kan gebruiken, en als je dan net voorbij de toevoeg knop gaat moet je weer helemaal door de site heen.
+
+Wat ik wel goed vind is dat je de focus ziet wanneer je er doorheen klikt:
+
+<img width="500" alt="focus" src="https://user-images.githubusercontent.com/60745348/110801795-de7a1e00-827d-11eb-9618-ac5eace15023.png">
+
+En als je dan het product wilt toevoegen en je er 4 wilt is dat wel makkelijk te doen:
+
+<img width="300" alt="toevoegen en aantallen" src="https://user-images.githubusercontent.com/60745348/110801762-d7531000-827d-11eb-9c76-f0b20edc9db2.png">
+
+Alleen ik kreeg een pop up en als je die dan wilt wegklikken moet je weer eerst helemaal door de site heen opnieuw en dan pas kom je bij de pop up:
+
+<img width="900" alt="pop-up reserveren winkelen" src="https://user-images.githubusercontent.com/60745348/110801775-dae69700-827d-11eb-8041-05390b4e5bd0.png">
+
+<img width="900" alt="focus op button pop up" src="https://user-images.githubusercontent.com/60745348/110801786-dcb05a80-827d-11eb-8f42-1135f10f062d.png">
+
+Over het algemeen werken de states wel goed als je er doorheen tabbed het kost alleen veel springen door links en is frustrerend. Want er staat in de footer heel veel alleen maar links en in de navigatie menubalk. 
 
 ### Welkoop:
 
-Site: [Welkoop]()
-...
+Site: [Welkoop](https://www.welkoop.nl/)
+Bij de welkoop mist *heeeeel* erg de focus state, als ik door links klik weet ik niet waar ik ben als ik er 10 keer doorheen klik, je ziet niks. Je moet echt naar het adres kijken waar de link heen gaat om te zien waar je op klikt. 
+
+<img width="1000" alt="welkoop nav" src="https://user-images.githubusercontent.com/60745348/110803036-12097800-827f-11eb-8818-77aff8f98bc8.png">
+
+Als je, als je op de afbeelding kijkt, bijvoorbeeld op de link 'inloggen' focust zie je niks geen state of feedback die aangeeft dat je daarop focust. De buttons op de website hebben ook geen feedback dus dat zie je ook niet.
 
 ## Hoe los je deze problemen op?
-Focus met tab bij links
-Voorbeeld van een goede website
+Het article op [User Testing](https://www.usertesting.com/blog/designing-better-keyboard-experiences) legt hier goed uit wat je moet doen om de accessibility van keyboard te verbeteren.
+
+Belangrijk is is dat de links, menu en knoppen goed bereikbaar zijn met het toetsenbord. Het bereik is al ingebouwd in HTML dus de meeste dingen zijn al bereikbaar. Om duidelijk aan te geven aan de gebruiker waar hij/zij is is gebruik te maken van de **:focus** en die goed te stylen in css met een duidelijke border om de links en bij buttons de hover state ook goed te stylen, dit activeert ook wanneer je focust op een button.
+
+Goed voorbeeld is gebruik van een slider bij het bekijken van videos op netflix of youtube, je kunt het op pauze zetten met spatie en vooruit en achteruit spoelen met pijltjes.
+
+# Bronnen:
