@@ -135,3 +135,8 @@ Belangrijk is is dat de links, menu en knoppen goed bereikbaar zijn met het toet
 Goed voorbeeld is gebruik van een slider bij het bekijken van videos op netflix of youtube, je kunt het op pauze zetten met spatie en vooruit en achteruit spoelen met pijltjes.
 
 # Bronnen:
+- [UserTesting - designing better keyboard experiences](https://www.usertesting.com/blog/designing-better-keyboard-experiences)
+- [UserTesting - why keyboard usability is more important than you think](https://www.usertesting.com/blog/why-keyboard-usability-is-more-important-than-you-think)
+- [WebAIM - Alt text](https://webaim.org/techniques/alttext/)
+- [Wikipedia](https://en.wikipedia.org/wiki/Help:Options_to_hide_an_image)
+- [Why would someone block images in email?](https://security.stackexchange.com/questions/7489/why-would-someone-want-to-block-images-in-email)
