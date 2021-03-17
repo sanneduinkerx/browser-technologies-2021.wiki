@@ -1,16 +1,18 @@
 # Gekozen use Case:
 
-4. Online foto album
-Ik wil een serie foto's van mijn vakantie kunnen bekijken, ik wil nieuwe foto's aan de serie kunnen toevoegen en een selectie in een carrousel kunnen bekijken.
+**Nerdy T-shirt**
+Ik wil mijn eigen t-shirt-met-nerdy-tekst kunnen ontwerpen, opslaan, bestellen, en een volgende keer dat ik de site bezoek kunnen gebruiken.
 
 **Vereisten**
-- Foto toevoegen aan een verzameling met meta-info zoals beschrijving, locatie, fotograaf, alt-tekst
-- Detailpagina foto
-- Overzichtspagina alle foto's
-- Serie samenstellen (welke foto's en in welke volgorde)
-- Overzichtspagina van een serie
-- Serie als carrousel aanbieden
-- Serie als slideshow aanbieden
+- Gegevens maker (naam, telefoon of email)
+- Kleur t-shirt
+- Tekst t-shirt
+- Maat t-shirt
+- M/V
+- Verder gaan waar je gebleven bent/ontwerp herzien
+- Validatie: alles moet zijn ingevuld. Geef duidelijke foutmeldingen
+- Gebruiker moet meerdere t-shirts kunnen maken en herzien, en moet dus een overzichtspagina hebben.
+- Bestel pagina om een ontwerp kopen en laten maken
 
 # Werkwijze:
 Schets eerst een wireflow en/of breakdown-schets met hoe de demo moet gaan werken en hoe het eruit komt te zien. 
