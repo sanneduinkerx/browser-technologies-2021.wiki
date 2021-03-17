@@ -42,5 +42,13 @@ Binnen use case:
   - De vormgeving van de button hangt af van de browser en waarin de client het bekijkt -> dit kan je aanpassen met CSS.
 - SVG 
 
+### 2. Usable
+- design patterns etc
+
+### 3. Pleasurable
+
+## Browser technology
+- [Web storage](w3.org/TR/webstorage/)
+
 
 
