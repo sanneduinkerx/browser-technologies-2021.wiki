@@ -43,12 +43,4 @@ Binnen use case:
 - SVG 
 
 
-### 2. Usable
-- design patterns etc
-
-### 3. Pleasurable
-
-## Browser technology
-- [Web storage](w3.org/TR/webstorage/)
-
 
