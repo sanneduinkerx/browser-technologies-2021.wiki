@@ -12,4 +12,14 @@ Ik wil een serie foto's van mijn vakantie kunnen bekijken, ik wil nieuwe foto's 
 - Serie als carrousel aanbieden
 - Serie als slideshow aanbieden
 
-# Gekozen use Case:
+# Werkwijze:
+Schets eerst een wireflow en/of breakdown-schets met hoe de demo moet gaan werken en hoe het eruit komt te zien. 
+Bepaal de functional/reliable, usable en pleasurable laag.
+
+Onderzoek voor de functional/reliable laag naar semantische HTML elementen
+Kijk voor de usable laag naar gebruiksvriendelijkheid en design patterns die je zou kunnen toepassen
+De meest 'enhanced' versie is super vet, gaaf en prettig om te gebruiken … Dit is de pleasurable laag.
+
+## Wireflow:
+
+
