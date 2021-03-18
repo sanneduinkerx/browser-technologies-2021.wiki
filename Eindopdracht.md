@@ -29,31 +29,39 @@
 
 <img width="900" alt="wireflow1 1" src="https://user-images.githubusercontent.com/60745348/111474937-dcf0a000-872c-11eb-9f03-f007e03bcb08.png">
 
+schermen toevoegen:
++ bestel scherm, met meer gegevens om te bestellen.
++ bevestiging scherm erbij met: bedankt voor je bestelling en naar je gemaild wat je bestelling is.
+
 ## De 3 lagen:
 
 ### 1. Functional/reliable
-Onderzoek semantische HTML elementen:
-Binnen use case:
-
-- Een form: 
+Wat sowieso moet werken, belangrijkste context in use case, core functionaliteiten:
+- Een **form** om te kunnen **invullen** om t shirt te maken en bestellen: 
    - Fieldset - form - label - input - checkbox/radio button
-- Button element:
-  - om forms te submitten
-  - De vormgeving van de button hangt af van de browser en waarin de client het bekijkt -> dit kan je aanpassen met CSS.
-- SVG 
+   - Button element, om te kunnen submitten
+- SVG, het shirt, product wat de user wilt kopen en bewerken
+- Data/formulier kunnen **opslaan** en later weer bekijken 
+- **form validatie**, of alles wel is ingevuld
+- **Meerdere** T-shirt maken -> en alle shirts kunnen bekijken in een **overzichtsscherm**
+- **Bevestiging** met alle gegevens op een scherm
 
 ### 2. Usable
-- design patterns etc
+Denk hier aan principles hoe verbeterd het ux
+- het formulier achter elkaar zetten voor betere ui, en met tab tussen wisselen.
+Valt css weg of bepaalde dingen niet support, dan formulieren gewoon onder elkaar, terug naar base.
+- Opmaak van links en buttons, **principle:** appearance follows behaviour
+- Ook toevoegen **principle:** one action per screen, misschien formulier meer opdelen, dus 1 actie per scherm. Per vraag alleen laten zien zodat de gebruiker niet overweldigd wordt van alle formulier inputs. (met js?) -> wel gewoon alle vragen laten zien bij laag 1, als dit wegvalt.
 
 ### 3. Pleasurable
-
+- Session storage - tussen door sessie opslaan, valt dit weg dan terug vallen naar, opslaan in server? in script checken of het available is zo ja, sla dan formulier op in een session storage. Is het niet available dan opslaan in een file met node en ophalen when requested van gebruiker. 
+- UI events, prettiger gebruik ([UI events](https://w3c.github.io/uievents/))
 
 ## Browser technology:
-Web api - [Web storage](w3.org/TR/webstorage/),
+Web api - [Web storage](w3.org/TR/webstorage/)
+
+Dit lijkt me wel interessant, nog nooit eerder mee gewerkt en kijken hoe ik dit oplos als het wegvalt.
+
 [Session storage](https://html.spec.whatwg.org/multipage/webstorage.html#webstorage)
 
 Als session storage wegvalt hoe vang je dat op? 
-
-
-
-
