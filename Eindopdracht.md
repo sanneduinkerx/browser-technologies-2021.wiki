@@ -55,7 +55,8 @@ Valt css weg of bepaalde dingen niet support, dan formulieren gewoon onder elkaa
 
 ### 3. Pleasurable
 - Session storage - tussen door sessie opslaan, valt dit weg dan terug vallen naar, opslaan in server? in script checken of het available is zo ja, sla dan formulier op in een session storage. Is het niet available dan opslaan in een file met node en ophalen when requested van gebruiker. 
-- UI events, prettiger gebruik ([UI events](https://w3c.github.io/uievents/))
+- Live update shirt wanneer je kleur en tekst kiest.
+- UI events (voor switchen van form), prettiger gebruik ([UI events](https://w3c.github.io/uievents/))
 
 ## Browser technology:
 Web api - [Web storage](w3.org/TR/webstorage/)
