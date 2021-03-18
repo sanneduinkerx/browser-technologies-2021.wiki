@@ -47,8 +47,13 @@ Binnen use case:
 
 ### 3. Pleasurable
 
-## Browser technology
-- [Web storage](w3.org/TR/webstorage/)
+
+## Browser technology:
+Web api - [Web storage](w3.org/TR/webstorage/),
+[Session storage](https://html.spec.whatwg.org/multipage/webstorage.html#webstorage)
+
+Als session storage wegvalt hoe vang je dat op? 
+
 
 
 
