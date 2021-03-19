@@ -66,3 +66,10 @@ Dit lijkt me wel interessant, nog nooit eerder mee gewerkt en kijken hoe ik dit 
 [Session storage](https://html.spec.whatwg.org/multipage/webstorage.html#webstorage)
 
 Als session storage wegvalt hoe vang je dat op? 
+
+## Testen in 4 browsers:
+
+- Chrome (laptop)
+- Firefox (laptop)
+- Safari IOS (op Iphone)
+- Chrome (op android telefoon) 
