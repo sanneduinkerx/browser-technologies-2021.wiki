@@ -59,7 +59,7 @@ Valt css weg of bepaalde dingen niet support, dan formulieren gewoon onder elkaa
 - UI events (voor switchen van form), prettiger gebruik ([UI events](https://w3c.github.io/uievents/))
 
 ## Browser technology:
-Web api - [Web storage](w3.org/TR/webstorage/)
+Web api - web storage
 
 Dit lijkt me wel interessant, nog nooit eerder mee gewerkt en kijken hoe ik dit oplos als het wegvalt.
 
