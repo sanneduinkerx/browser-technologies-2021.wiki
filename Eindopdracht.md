@@ -77,4 +77,4 @@ Als session storage wegvalt hoe vang je dat op?
 ## 2 enhancements:
 
 - Live veranderen van het Shirt
-- Form fieldset verstoppen totdat de gebruiker de eerste heeft ingevuld/daar aan toe is, one action per screen sort off
+- Form fieldset verstoppen totdat de gebruiker de eerste heeft ingevuld/daar aan toe is, one action per screen sort off (of echt maar 1 vraag per keer laten zien)
