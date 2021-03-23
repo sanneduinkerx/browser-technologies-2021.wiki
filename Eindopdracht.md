@@ -73,3 +73,8 @@ Als session storage wegvalt hoe vang je dat op?
 - Firefox (laptop)
 - Safari IOS (op Iphone)
 - Chrome (op android telefoon) 
+
+## 2 enhancements:
+
+- Live veranderen van het Shirt
+- Form fieldset verstoppen totdat de gebruiker de eerste heeft ingevuld/daar aan toe is, one action per screen sort off
