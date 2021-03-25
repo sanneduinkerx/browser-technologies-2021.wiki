@@ -75,6 +75,9 @@ Als session storage wegvalt hoe vang je dat op?
 - Chrome (op android telefoon) 
 
 ## 2 enhancements:
-
 - Live veranderen van het Shirt
-- Form fieldset verstoppen totdat de gebruiker de eerste heeft ingevuld/daar aan toe is, one action per screen sort off (of echt maar 1 vraag per keer laten zien)
+- stylen van form
+
+## nieuwe wireflow, nieuw plan:
+
+![](https://user-images.githubusercontent.com/60745348/112509400-b7990d00-8d90-11eb-8110-a3e91da1e7a5.png)
