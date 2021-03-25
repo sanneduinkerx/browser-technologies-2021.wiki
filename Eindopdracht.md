@@ -80,4 +80,4 @@ Als session storage wegvalt hoe vang je dat op?
 
 ## nieuwe wireflow, nieuw plan:
 
-![](https://user-images.githubusercontent.com/60745348/112509400-b7990d00-8d90-11eb-8110-a3e91da1e7a5.png)
+![](https://user-images.githubusercontent.com/60745348/112509718-05ae1080-8d91-11eb-8ca9-c49333c56346.png)
