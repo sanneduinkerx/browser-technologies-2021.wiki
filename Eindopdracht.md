@@ -48,15 +48,12 @@ Wat sowieso moet werken, belangrijkste context in use case, core functionaliteit
 
 ### 2. Usable
 Denk hier aan principles hoe verbeterd het ux
-- het formulier achter elkaar zetten voor betere ui, en met tab tussen wisselen.
-Valt css weg of bepaalde dingen niet support, dan formulieren gewoon onder elkaar, terug naar base.
 - Opmaak van links en buttons, **principle:** appearance follows behaviour
-- Ook toevoegen **principle:** one action per screen, misschien formulier meer opdelen, dus 1 actie per scherm. Per vraag alleen laten zien zodat de gebruiker niet overweldigd wordt van alle formulier inputs. (met js?) -> wel gewoon alle vragen laten zien bij laag 1, als dit wegvalt.
+- UI, form validation, geef aan alle errors, ik overschrijf hiermee de ingebouwde html errors omdat die er 1 per keer geeft
 
 ### 3. Pleasurable
-- Session storage - tussen door sessie opslaan, valt dit weg dan terug vallen naar, opslaan in server? in script checken of het available is zo ja, sla dan formulier op in een session storage. Is het niet available dan opslaan in een file met node en ophalen when requested van gebruiker. 
+- local storage - tussen door sessie opslaan, valt dit weg dan terug vallen naar, opslaan in server? in script checken of het available is zo ja, sla dan formulier op in een session storage. Is het niet available dan opslaan in een file met node en ophalen when requested van gebruiker. 
 - Live update shirt wanneer je kleur en tekst kiest.
-- UI events (voor switchen van form), prettiger gebruik ([UI events](https://w3c.github.io/uievents/))
 
 ## Browser technology:
 Web api - web storage
