@@ -1,5 +1,3 @@
-## Screenshots
-
 ## toetsenbord
 <img width="800" alt="Screenshot 2021-03-30 at 23 24 18" src="https://user-images.githubusercontent.com/60745348/113063495-b105fd80-91b5-11eb-9c10-806062598601.png">
 <img width="800" alt="Screenshot 2021-03-30 at 23 24 31" src="https://user-images.githubusercontent.com/60745348/113063496-b105fd80-91b5-11eb-84f7-1f799c07e41a.png">
