@@ -40,6 +40,7 @@ Daarnaast kan de gebruiker alsnog zien wat het resultaat is op de volgende pagin
 
 ## toetsenbord
 
-img here
-
 Ik heb in chrome en firefox toetsenbord getest. Op chrome kan je door de hele pagina met toetsenbord. Ik liep alleen bij firefox er tegen aan meteen op de beginpagina, firefox ziet geen links als je met tab erdoorheen gaat. Daarvoor heb ik de oplossing om een klein form te maken met de button die dan naar de volgende pagina gaat, verder doet het form niks maar ik heb het zo gefaked dat de button een link lijkt. Nu kun je wel op firefox door de hele website met toetsenbord.
+
+<img width="900" alt="Screenshot 2021-03-30 at 23 02 41" src="https://user-images.githubusercontent.com/60745348/113061213-02ac8900-91b2-11eb-96df-46b7faf3a904.png">
+
