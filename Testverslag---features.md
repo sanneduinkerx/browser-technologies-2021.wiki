@@ -32,7 +32,7 @@ Ik heb ook getest op javascript uitzetten:
 <img width="900" alt="Screenshot 2021-03-31 at 11 45 18" src="https://user-images.githubusercontent.com/60745348/113131184-2fe25100-921d-11eb-9f98-b527430aa3bb.png">
 
 Als de javascript uitstaat dan zie je geen svg shirt omdat live updaten dan niet werkt, dus dat is de fallback als js uitstaat.
-Daarnaast werkt dan de local storage ook niet. Maar de belangrijkste functies werken nog wel.
+Daarnaast werkt dan de local storage ook niet. Maar de belangrijkste functies werken nog wel. En ook form validatie werkt nog, omdat dat server side is gedaan.
 
 Daarnaast kan de gebruiker alsnog zien wat het resultaat is op de volgende pagina om te checken.
 
