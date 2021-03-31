@@ -13,7 +13,7 @@ Als je op de volgende pagina komt is dit het eerste wat je ziet. Het is goed dat
 
 <img width="300" alt="android" src="https://user-images.githubusercontent.com/60745348/113063002-e827df00-91b4-11eb-8405-f52f26afbac1.JPG">
 
-Als je iets invult zie je het shirt nog updaten dat is ook als je kiest voor een kleur.
+Als je iets invult zie je het shirt nog updaten dat is ook als je kiest voor een kleur. Daarnaast als je de pagina refreshed dan blijft het formulier staan.
 
 <img width="300" alt="android" src="https://user-images.githubusercontent.com/60745348/113063009-ea8a3900-91b4-11eb-8964-780e5b3b6637.JPG">
 
